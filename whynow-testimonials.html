@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Why Now? &mdash; Testimonials</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #f5f3ee;
+      color: #111;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 2rem;
+      background: #fff;
+      border-bottom: 1px solid #e5e1d8;
+    }
+
+    .wordmark {
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: -.02em;
+      color: #111;
+    }
+
+    .wordmark span {
+      color: #e8320a;
+    }
+
+    nav {
+      display: flex;
+      gap: 1.75rem;
+      font-size: .82rem;
+      font-weight: 500;
+      color: #888;
+      letter-spacing: .01em;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      font-size: .72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      color: #e8320a;
+      background: rgba(232, 50, 10, .08);
+      border: 1px solid rgba(232, 50, 10, .2);
+      border-radius: 99px;
+      padding: .25rem .75rem;
+    }
+
+    .status-pill::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #e8320a;
+      animation: blink 1.4s ease-in-out infinite;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: .25; }
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    .eyebrow {
+      font-size: .7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .14em;
+      color: #e8320a;
+      margin-bottom: 1.25rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      font-weight: 900;
+      letter-spacing: -.03em;
+      line-height: 1.1;
+      color: #111;
+      max-width: 580px;
+      margin-bottom: 1.25rem;
+    }
+
+    h1 em {
+      font-style: normal;
+      color: #e8320a;
+    }
+
+    .sub {
+      font-size: 1rem;
+      color: #666;
+      max-width: 400px;
+      line-height: 1.6;
+      margin-bottom: 2.5rem;
+    }
+
+    .notify-form {
+      display: flex;
+      gap: .5rem;
+      max-width: 360px;
+      width: 100%;
+    }
+
+    .notify-form input {
+      flex: 1;
+      padding: .65rem 1rem;
+      border: 1.5px solid #ddd;
+      border-radius: 6px;
+      font-size: .88rem;
+      background: #fff;
+      color: #111;
+      outline: none;
+      transition: border-color .15s;
+    }
+
+    .notify-form input:focus {
+      border-color: #e8320a;
+    }
+
+    .notify-form button {
+      padding: .65rem 1.25rem;
+      background: #e8320a;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: .85rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background .15s;
+    }
+
+    .notify-form button:hover {
+      background: #c62a08;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.25rem 2rem;
+      font-size: .72rem;
+      color: #aaa;
+      border-top: 1px solid #e5e1d8;
+      background: #fff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wordmark">Why Now<span>?</span></div>
+    <nav>
+      <span>Testimonials</span>
+      <span>About</span>
+      <span>Take Action</span>
+    </nav>
+    <div class="status-pill">Maintenance</div>
+  </header>
+
+  <main>
+    <p class="eyebrow">Testimonials Archive</p>
+    <h1>We&rsquo;ll be back <em>soon.</em></h1>
+    <p class="sub">This page is down for maintenance. Check back later &mdash; the archive isn&rsquo;t going anywhere.</p>
+    <form class="notify-form" onsubmit="return false;">
+      <input type="email" placeholder="Get notified when we&rsquo;re back">
+      <button type="submit">Notify me</button>
+    </form>
+  </main>
+
+  <footer>
+    &copy; Why Now? &mdash; All rights reserved
+  </footer>
+</body>
+</html>
